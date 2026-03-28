@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>To-Do-List</title>
+        <link rel="stylesheet" href="to-do-style.css">
+        <script src="JQuery_CDN.js"></script>
+    </head>
+
+    <body>
+
+        <div id="To-do-list">
+            <h1>To-Do-List</h1>
+        </div>
+
+        <div id="main">
+            <input type="text" id="input" placeholder="Enter Your Task">
+            <br><br>
+            <button id="btn" onclick="addbtn()">Add your task</button>
+        </div>
+
+        <div id="container">
+            <h1>Your Tasks:</h1>
+            <ol id="list"></ol>
+
+            <button id="clear"
+                onclick="document.getElementById('list').innerHTML = ''">
+                Clear All Tasks
+            </button>
+        </div>
+
+        <script>
+            
+            function addbtn() {
+
+            let input = document.getElementById('input')
+            let list = document.getElementById('list')
+
+            if (input.value === "") {
+                alert("Please enter your task")
+                return
+            }
+
+            let newElem = document.createElement('li')
+            newElem.style.display = "none"
+            newElem.innerHTML = input.value
+
+            let delbtn = document.createElement('button')
+            delbtn.innerHTML = " Delete"
+            delbtn.id = "deletebtn"
+
+            delbtn.onclick = function () {
+                $(newElem).fadeOut(500, function () {
+                    newElem.remove()
+                })
+            }
+
+            let checkbox = document.createElement('input')
+            checkbox.type = "checkbox"
+            checkbox.onclick = function () {
+                newElem.style.textDecoration =
+                checkbox.checked ? "line-through" : "none"
+            }
+
+            newElem.prepend(checkbox)
+            newElem.appendChild(delbtn)
+            list.appendChild(newElem)
+
+            $(newElem).slideDown(500)
+
+            input.value = ""
+        }
+        </script>
+
+        </body>
+</html>

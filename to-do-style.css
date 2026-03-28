@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#To-do-list{
+    font-size: 20px;
+    text-align: center;
+    background-color:coral;
+    font-style: bold;
+}
+#main{
+    display: flex;
+}
+#input{
+    width: 400px;
+    height: 30px;
+    margin-top: 20px;
+    margin-left: 50px;
+    font-size: 16px;
+    padding-left: 10px;
+    background-color: lightskyblue;
+}
+#btn{
+    width: 150px;
+    height: auto;
+    margin-left: 10px;
+    margin-top: 20px;
+    font-size: 16px;
+    background-color: rgb(20, 91, 183);
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 0%;
+}
+#container{
+    margin-top: 20px;
+    height: 100vh;
+    width: auto;
+}
+#list{
+    background-color: lightgrey;
+    width: auto;
+    height: auto;
+    margin-top: 20px;
+    margin-left: 50px;
+    padding: 10px;
+    font-size: 20px;
+    text-align: left;
+    font-family: 'Times New Roman', Times, serif;
+}
+#deletebtn{
+    width: 100px;
+    height: auto;
+    margin-left: 10px;
+    margin-top: 20px;
+    font-size: 16px;
+    background-color: rgb(183, 20, 20);
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+#clear{
+    margin-left: 50px;
+    color: red;
+}
